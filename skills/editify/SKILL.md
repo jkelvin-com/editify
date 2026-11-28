@@ -174,6 +174,8 @@ cd ~/Claude/Code/video-toolkit && npx remotion --version | tail -1; HYPERFRAMES_
 
 55. Finals are named `<project>-<number>-<slug>-9x16.mp4` and go in `shorts/`. Each gets a 540x960 review copy under 27 MB in `shorts/review/`.
 56. `POSTS.md` gets one entry per short: a 2-line caption in the creator's voice, 3 to 6 hashtags and the cover frame time.
+   - The caption and hashtags sit together in one plain code block, ready to copy and paste into the posting app as is. Nothing else goes inside the block. The cover frame time goes on its own line outside it.
+   - When delivering, show that same block in chat, not a numbered item.
 57. After each short, delete its work files (`video.mp4`, `voice.wav`, `mix.wav`, `mix_ln.wav`, source clips). Keep caches until the batch is done.
 58. Ping the creator (YOUR PROFILE) when the cut list, the pilot and the batch are each ready, and when anything fails.
 59. If the creator keeps a notes vault with its own logging rules, follow them as well.
