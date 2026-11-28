@@ -25,3 +25,7 @@ On first run, fill in YOUR PROFILE in `SKILL.md` (name, handle, voice, sign-off)
 Node.js, Python 3.12 (uv), ffmpeg, yt-dlp, WhisperX, Remotion, HyperFrames, givemotion, Playwright, Manim and numpy, plus third-party skills for Remotion, HyperFrames, givemotion, UI design, animation principles and short-form craft. The full table and install commands are in `skills/editify/SKILL.md`. Read every third-party skill before you run it.
 
 Everything runs locally. Nothing gets uploaded or posted without your word.
+
+## Licence
+
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it with credit, but not for commercial use. The third-party tools and skills it installs keep their own licences.
